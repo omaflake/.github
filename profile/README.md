@@ -4,7 +4,7 @@
 
 **Clean, disposable NixOS and macOS virtual machines on Mac and Linux – one click away.**
 
-[Download](https://omaflake.app) · [Documentation](https://omaflake.dev) · [Recipes](https://github.com/omaflake/recipes) ·
+[Download](https://omaflake.app) · [Documentation](https://omaflake.dev) · [Catalog](https://github.com/omaflake/catalog) ·
 [Discussions](https://github.com/orgs/omaflake/discussions)
 
 omaflake builds VM templates from **recipes** you declare in Nix and runs disposable VMs from them – from an app (the menu
@@ -16,16 +16,18 @@ bar on a Mac, a native window on Linux), `omaf ui` or the `omaf` CLI. Templates 
   installed from Apple's restore image without manual steps.
 - **Recipes from sources:** the official catalog, other GitHub repositories (also private), or a local folder – share
   recipes, not machines.
-- **Integrated:** sound and microphone, shared clipboard with text and images, the host's camera in NixOS guests,
-  shared folders, dynamic resolution, ephemeral VMs.
+- **Integrated:** sound and microphone, shared clipboard with text and images, the host's camera (NixOS
+  guests; macOS guests through OBS or omaflake's own camera extension), volumes shared between VMs, networks between
+  VMs, dynamic resolution, ephemeral VMs.
 - **Portable:** export VMs, templates and recipes as packages to an external disk and back, or run a VM from there.
-- **Doctor:** checks what the computer brings and names the fix; on a Mac it sets up Nix, nix-darwin and the Linux
+- **Doctor:** checks what the computer brings and names the fix; on a Mac it sets up Nix and omaflake's own Linux
   builder by click.
 
 | Repository | What |
 |---|---|
-| [omaflake](https://github.com/omaflake/omaflake) | the apps for macOS and Linux, the `omaf` CLI, the macOS runner, the patched QEMU and the image flake |
-| [recipes](https://github.com/omaflake/recipes) | the official recipe catalog – and the template for your own recipe source |
+| [omaflake](https://github.com/omaflake/omaflake) | the apps for macOS and Linux, the `omaf` CLI (all crates on [crates.io](https://crates.io/crates/omaflake)), the macOS runner, the patched QEMU and the image flake |
+| [catalog](https://github.com/omaflake/catalog) | the official catalog: recipes, modules, key bindings and looks – and the template for your own source |
+| [brand](https://github.com/omaflake/brand) | the brand kit: logo, icons, colours, wallpapers |
 | [website](https://github.com/omaflake/website) | omaflake's landing page |
 
 ### The name
